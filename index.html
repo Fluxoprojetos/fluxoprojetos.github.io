@@ -133,6 +133,19 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--cinza)}
 .meta b{color:var(--gelo);font-weight:600}
 .aviso{margin-top:clamp(36px,5vw,56px);font-size:13px;color:var(--cinza)}
+/* diferencial */
+.dif{background:var(--tinta2);border-block:1px solid #22263a}
+.dif-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dif h2{font-size:clamp(32px,4.4vw,56px)}
+.dif h2 span{color:var(--limao)}
+.dif-num{background:var(--tinta);border:1px solid #2a2e46;border-radius:22px;padding:28px}
+.dif-num .big{font:700 clamp(72px,9vw,120px)/.9 "Space Grotesk",sans-serif;letter-spacing:-.04em;color:var(--gelo)}
+.dif-num .big em{font-style:normal;color:var(--limao)}
+.dif-num>p{color:var(--cinza);margin:6px 0 18px}
+.dif-num ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.dif-num li{padding-left:26px;position:relative;color:#d9d8d2}
+.dif-num li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:5px;border-radius:3px;background:var(--violeta);transform:skewX(-30deg)}
+@media(max-width:760px){.dif-grid{grid-template-columns:1fr}}
 /* setores e processo */
 .setores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .setor{border-top:4px solid var(--violeta);padding-top:14px}
@@ -187,7 +200,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <a href="#como">Como trabalho</a>
       <a href="#contato">Contato</a>
     </div>
-    <a class="btn" href="https://wa.me/5522992157395?text=Ol%C3%A1%20Felipe!%20Vi%20o%20portf%C3%B3lio%20da%20Fluxo%20Digital%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <a class="btn" href="https://wa.me/5522998968443?text=Ol%C3%A1%20Fabiano!%20Vi%20o%20portf%C3%B3lio%20da%20Fluxo%20Digital%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar com Vendas</a>
   </div>
 </nav>
 
@@ -195,7 +208,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   <div class="rastros" id="rastros" aria-hidden="true"></div>
   <div class="wrap">
     <h1>Apps, sites e redes sociais feitos para o seu negócio <span>andar.</span></h1>
-    <p class="sub">A Fluxo Digital cria sistemas, aplicativos, sites e conteúdo sob medida para empresas de saúde, indústria, logística e comércio. Cada projeto começa entendendo como a sua empresa trabalha hoje.</p>
+    <p class="sub">A Fluxo Digital cria sistemas, aplicativos, sites e conteúdo sob medida para empresas de saúde, indústria, logística e comércio. Por trás de cada projeto, mais de 20 anos de experiência com sistemas de gestão ERP.</p>
     <div class="acoes">
       <a class="btn" href="#portfolio">Ver trabalhos</a>
       <a class="btn sec" href="#contato">Pedir orçamento</a>
@@ -203,15 +216,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
     <div class="vitrine" aria-label="Amostra dos trabalhos">
       <figure>
-        <div class="foto-real"><img src="fichas.jpg" alt="Sistema de fichas de cadastro aberto no notebook da clínica" width="1080" height="850"><span class="selo">Em uso na clínica</span></div>
+        <div class="foto-real"><img src="img/fichas.jpg" alt="Sistema de fichas de cadastro aberto no notebook da clínica" width="1080" height="850"><span class="selo">Em uso na clínica</span></div>
         <figcaption>Sistema para clínica</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="app.jpg" alt="Tela inicial do app Recuper-Ação com frase do dia e tempo limpo" width="540" height="965"></div>
+        <div class="phone"><img src="img/app.jpg" alt="Tela inicial do app Recuper-Ação com frase do dia e tempo limpo" width="540" height="965"></div>
         <figcaption>App de recuperação com IA</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="livro.jpg" alt="Página do livro Para Além do Vício aberta no celular" width="540" height="880"></div>
+        <div class="phone"><img src="img/livro.jpg" alt="Página do livro Para Além do Vício aberta no celular" width="540" height="880"></div>
         <figcaption>Landing page de livro</figcaption>
       </figure>
       <figure>
@@ -270,6 +283,29 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   </div>
 </section>
 
+<section class="band dif" id="diferencial">
+  <div class="wrap">
+    <div class="dif-grid">
+      <div>
+        <span class="tag">O diferencial</span>
+        <h2 style="margin-top:16px">Antes de programar, eu entendo o seu <span>negócio.</span></h2>
+        <p class="sub" style="margin-top:18px">Muita gente sabe programar. Poucos sabem como uma empresa funciona por dentro. Há mais de 20 anos eu trabalho com sistemas de gestão ERP em diversas áreas: financeiro, faturamento, contratos, convênios, estoque e administrativo.</p>
+        <p class="sub" style="margin-top:12px">Por isso, eu não começo pelo código. Começo pelo seu processo: onde o dinheiro entra, onde ele se perde, o que trava a sua equipe e o que o relatório precisa mostrar no fim do mês.</p>
+      </div>
+      <div class="dif-num">
+        <div class="big">20<em>+</em></div>
+        <p>anos dentro de sistemas de gestão ERP</p>
+        <ul>
+          <li>Falo a língua do seu negócio, não só a da programação</li>
+          <li>Antecipo problemas que só aparecem com meses de uso</li>
+          <li>Relatórios que ajudam a decidir, não dados soltos</li>
+          <li>Sistema pensado para quem vai usar no dia a dia</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="portfolio">
   <div class="wrap">
     <div class="titulo">
@@ -280,7 +316,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     <div class="casos">
       <article class="caso">
         <div class="arte">
-          <div class="foto-real" style="max-width:520px;margin-inline:auto"><img src="fichas.jpg" alt="Sistema de fichas de cadastro em uso no notebook da clínica" width="1080" height="850" loading="lazy"><span class="selo">Foto real, em uso</span></div>
+          <div class="foto-real" style="max-width:520px;margin-inline:auto"><img src="img/fichas.jpg" alt="Sistema de fichas de cadastro em uso no notebook da clínica" width="1080" height="850" loading="lazy"><span class="selo">Foto real, em uso</span></div>
         </div>
         
         <div class="texto">
@@ -299,7 +335,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
       <article class="caso">
         <div class="arte">
-          <div class="dupla"><div class="phone"><img src="app.jpg" alt="App Recuper-Ação: frase do dia, contador de tempo limpo e chaveiros conquistados" width="540" height="965" loading="lazy"></div><div class="phone"><img src="anny.jpg" alt="Conversa com a Anny, a assistente de inteligência artificial do app, com o botão Preciso de ajuda agora" width="540" height="965" loading="lazy"></div></div>
+          <div class="dupla"><div class="phone"><img src="img/app.jpg" alt="App Recuper-Ação: frase do dia, contador de tempo limpo e chaveiros conquistados" width="540" height="965" loading="lazy"></div><div class="phone"><img src="img/anny.jpg" alt="Conversa com a Anny, a assistente de inteligência artificial do app, com o botão Preciso de ajuda agora" width="540" height="965" loading="lazy"></div></div>
         </div>
         
         <div class="texto">
@@ -318,7 +354,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
       <article class="caso">
         <div class="arte">
-          <div class="phone g"><img src="livro.jpg" alt="Landing page do livro Para Além do Vício no celular" width="540" height="880" loading="lazy"></div>
+          <div class="phone g"><img src="img/livro.jpg" alt="Landing page do livro Para Além do Vício no celular" width="540" height="880" loading="lazy"></div>
         </div>
         
         <div class="texto">
@@ -391,10 +427,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
       <p class="sub" style="margin-top:16px">Conte em poucas palavras o que você precisa. A primeira conversa e o questionário são sem compromisso.</p>
     </div>
     <div class="contatos">
-      <div><small>WhatsApp</small><strong>(22) 99215-7395</strong></div>
+      <div><small>Departamento de Vendas · Fabiano Freitas</small><strong>(22) 99896-8443</strong></div>
+      <div><small>Responsável técnico · Felipe Marques</small><strong>(22) 99215-7395</strong></div>
       <div><small>E-mail</small><strong style="white-space:normal;overflow-wrap:anywhere"><a href="mailto:projetos.fluxodigital@gmail.com" style="text-decoration:none">projetos.fluxodigital@gmail.com</a></strong></div>
       <div><small>Instagram</small><strong><a href="https://www.instagram.com/fluxodigital.projetos/" target="_blank" rel="noopener" style="text-decoration:none;color:var(--limao)">@fluxodigital.projetos</a></strong></div>
-      <a class="btn" href="https://wa.me/5522992157395?text=Ol%C3%A1%20Felipe!%20Vi%20o%20portf%C3%B3lio%20da%20Fluxo%20Digital%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+      <a class="btn" href="https://wa.me/5522998968443?text=Ol%C3%A1%20Fabiano!%20Vi%20o%20portf%C3%B3lio%20da%20Fluxo%20Digital%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento com Vendas</a>
     </div>
   </div>
 </section>
@@ -402,7 +439,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <span class="marca"><svg width="36" height="28" aria-hidden="true"><use href="#logo"/></svg><span><b style="font-size:18px">Flu<i>x</i>o</b><small>DIGITAL</small></span></span>
-    <span>Felipe Marques · Macaé, RJ · Atendimento em todo o Brasil · <a href="https://www.instagram.com/fluxodigital.projetos/" target="_blank" rel="noopener">@fluxodigital.projetos</a></span>
+    <span>Felipe Marques · Macaé, RJ · Atendimento em todo o Brasil · Vendas: Fabiano Freitas (22) 99896-8443 · <a href="https://www.instagram.com/fluxodigital.projetos/" target="_blank" rel="noopener">@fluxodigital.projetos</a></span>
   </div>
 </footer>
 
